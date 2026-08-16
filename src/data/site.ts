@@ -111,14 +111,14 @@ export const projects = [
     ],
   },
   {
-    name: "SpacedRevision",
-    tagline: "Spaced-repetition learning platform",
+    name: "TaskQuadrant",
+    tagline: "Internal team tool, built at SpacedRevision",
     description:
-      "The EdTech platform I build at work: a learning tool that uses spaced repetition to improve retention and exam performance. Next.js web app and a React Native mobile app on a shared design system, backed by Node.js and MySQL with Redis caching, JWT auth, role-based access for students and instructors, and third-party AI APIs for content and study plans.",
-    stack: ["Next.js", "React Native", "Node.js", "MySQL", "Redis", "AWS"],
-    image: "/photos/projects/spacedrevision.webp",
+      "An internal tool I built at SpacedRevision: a professional Eisenhower Matrix platform for small teams. Tasks sort across the four urgent/important quadrants with drag-and-drop, including moving tasks between teammates' quadrants in real time. Progress shows up as heatmaps and completion-velocity metrics, so the team stays focused on what actually drives impact.",
+    stack: ["Next.js", "Node.js"],
+    image: "/photos/projects/taskquadrant.webp",
     links: [
-      { label: "spacedrevision.com", href: "https://www.spacedrevision.com" },
+      { label: "taskquadrant.com", href: "https://taskquadrant.com" },
     ],
   },
   {
